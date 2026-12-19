@@ -1,0 +1,43 @@
+{
+    "model": {
+        "type": "minecraft:select",
+        "property": "minecraft:display_context",
+        "cases": [
+            {
+                "when": "fixed",
+                "model": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:block/lapis_ore",
+                    "transformation": {
+                        "left_rotation": [
+                            0,
+                            0,
+                            0,
+                            1
+                        ],
+                        "right_rotation": [
+                            -0.23911762,
+                            0.36964381,
+                            -0.09904576,
+                            0.8923991
+                        ],
+                        "scale": [
+                            2.25,
+                            2.25,
+                            0.001
+                        ],
+                        "translation": [
+                            -1.0925,
+                            -0.475,
+                            0.5
+                        ]
+                    }
+                }
+            }
+        ],
+        "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:block/lapis_ore"
+        }
+    }
+}

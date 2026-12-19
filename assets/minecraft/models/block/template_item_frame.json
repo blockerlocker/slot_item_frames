@@ -1,0 +1,21 @@
+{
+	"textures": {
+		"0": "block/slot",
+		"particle": "block/slot"
+	},
+	"elements": [
+		{
+			"from": [0, 0, 15],
+			"to": [16, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 14]},
+			"faces": {
+				"north": {"uv": [0, 0, 4.5, 4.5], "texture": "#0"},
+				"east": {"uv": [0, 0, 0.25, 4.5], "texture": "#0"},
+				"south": {"uv": [4.5, 0, 0, 4.5], "texture": "#0"},
+				"west": {"uv": [4.25, 0, 4.5, 4.5], "texture": "#0"},
+				"up": {"uv": [4.5, 0, 0, 0.25], "texture": "#0"},
+				"down": {"uv": [4.5, 4.25, 0, 4.5], "texture": "#0"}
+			}
+		}
+	]
+}
